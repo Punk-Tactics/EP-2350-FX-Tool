@@ -15,7 +15,7 @@ import { renderFormatGuide, TE_GUIDE_URL } from '../mcp/formatGuide';
 export const CANONICAL_APP_URL = 'https://ep2350.fans';
 export const CANONICAL_GUIDE_URL = `${CANONICAL_APP_URL}/guide`;
 export const CANONICAL_MCP_URL = `${CANONICAL_APP_URL}/mcp`;
-export const GITHUB_REPO_URL = 'https://github.com/MaksimVerzakov/EP-2350-FX-Tool';
+export const GITHUB_REPO_URL = 'https://github.com/Punk-Tactics/EP-2350-FX-Tool';
 
 export interface GeoAsset {
   fileName: string;

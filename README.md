@@ -2,7 +2,7 @@
 
 A companion web workbench, DSP audio engine, hardware validator, community pack library, and **MCP server for AI assistants** for designing, auditioning, and deploying effect packs on the [Teenage Engineering EP-2350 (Ting) fx mic](https://teenage.engineering/guides/ep-2350).
 
-- **Web App (Canonical)**: [ep2350.fans](https://ep2350.fans/) (GitHub Pages mirror: [maksimverzakov.github.io/EP-2350-FX-Tool](https://maksimverzakov.github.io/EP-2350-FX-Tool/))
+- **Web App (Canonical)**: [ep2350.fans](https://ep2350.fans/) (GitHub Pages mirror: [punk-tactics.github.io/EP-2350-FX-Tool](https://punk-tactics.github.io/EP-2350-FX-Tool/))
 - **Community packs**: the LIBRARY tab at [ep2350.fans](https://ep2350.fans/); each pack has its own page at `ep2350.fans/packs/<id>` (API: `ep2350.fans/api/presets`).
 - **EP-2350 FX Tool Guide** (effects, BUS routing, limits, import/export, connecting the mic, MCP): [ep2350.fans/guide](https://ep2350.fans/guide)
 - **MCP Server**: `https://ep2350.fans/mcp`

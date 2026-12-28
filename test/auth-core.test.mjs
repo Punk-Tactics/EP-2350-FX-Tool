@@ -431,9 +431,9 @@ const usernames = await import(`${pathToFileURL(usernamesOut).href}?t=${Date.now
   const prevWindow = globalThis.window;
   const prevFetch = globalThis.fetch;
   try {
-    globalThis.window = { location: { origin: 'https://maksimverzakov.github.io' } };
+    globalThis.window = { location: { origin: 'https://punk-tactics.github.io' } };
     assert.strictEqual(authClient.isCrossOriginApi(''), false);
-    assert.strictEqual(authClient.isCrossOriginApi('https://maksimverzakov.github.io'), false);
+    assert.strictEqual(authClient.isCrossOriginApi('https://punk-tactics.github.io'), false);
     assert.strictEqual(authClient.isCrossOriginApi('https://ep2350.fans'), true);
 
     // fetchAuthMe: signed in, signed out, and HTTP 500 throw
