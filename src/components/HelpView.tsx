@@ -16,7 +16,7 @@ import { Block, Button, Key, Tag } from './ui';
  * Effect controls, ranges and defaults come from EFFECTS_REGISTRY, shown as the editor's knobs show them.
  */
 
-const GITHUB_URL = 'https://github.com/MaksimVerzakov/EP-2350-FX-Tool';
+const GITHUB_URL = 'https://github.com/Punk-Tactics/EP-2350-FX-Tool';
 
 /**
  * The MCP endpoint for this deployment: the same origin when the app is served by the Cloudflare

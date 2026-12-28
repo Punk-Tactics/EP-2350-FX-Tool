@@ -2171,9 +2171,9 @@ console.log('✓ Suite 16: Format guide, build and MCP panel verified');
       method: 'POST',
       body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'validate_pack', arguments: { config: dubText } } })
     }),
-    { ...env, EP2350_UI_URL: 'https://maksimverzakov.github.io/EP-2350-FX-Tool/' }
+    { ...env, EP2350_UI_URL: 'https://punk-tactics.github.io/EP-2350-FX-Tool/' }
   );
-  assert.ok((await pinned.json()).result.structuredContent.shareUrl.startsWith('https://maksimverzakov.github.io/EP-2350-FX-Tool/#'));
+  assert.ok((await pinned.json()).result.structuredContent.shareUrl.startsWith('https://punk-tactics.github.io/EP-2350-FX-Tool/#'));
 
   // 17j. Hosting config: Worker runs for /mcp and /api with the pack library's D1 database; the bundle stays out of the public assets
   const wrangler = fs.readFileSync(path.join(ROOT_DIR, 'wrangler.jsonc'), 'utf8');
@@ -3131,7 +3131,7 @@ console.log('✓ Suite 28: Mic opens only while the handle is squeezed; samples 
     const d = new Date(`${updated[1]} UTC`);
     assert.strictEqual(LEGAL_PAGES_UPDATED[page], d.toISOString().slice(0, 10), `sitemap lastmod for /${page}/ must match its "Last updated" date`);
     assert.ok(html.startsWith('<!doctype html>') && html.includes('../legal.css'), `public/${page}/index.html must be a styled page`);
-    assert.ok(html.includes('github.com/MaksimVerzakov/EP-2350-FX-Tool/issues'), `${page} page must give a contact`);
+    assert.ok(html.includes('github.com/Punk-Tactics/EP-2350-FX-Tool/issues'), `${page} page must give a contact`);
   }
 
   // Directory listing assets: square icon and MCP Registry server.json pointing at the live endpoint

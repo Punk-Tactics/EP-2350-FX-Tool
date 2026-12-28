@@ -3,7 +3,7 @@ import { createEmptyPack } from '../constants/defaultPresets';
 import { parseConfigJson } from './parser';
 import { serializeToConfigJson } from './serializer';
 
-export const DEFAULT_PUBLIC_APP_URL = 'https://maksimverzakov.github.io/EP-2350-FX-Tool';
+export const DEFAULT_PUBLIC_APP_URL = 'https://ep2350.fans';
 /** Public MCP endpoint (Cloudflare Worker, src/mcp/worker.ts). GitHub Pages has no server code. */
 export const DEFAULT_MCP_URL = 'https://ep2350.fans/mcp';
 
